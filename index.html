@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Repel | Professional Herbal Prototype</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(15px); }
+        
+        /* Pulse Animation for Science Section */
+        .pulse-green { animation: pulse 2s infinite; }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+
+        .neem-card:hover .neem-overlay { opacity: 1; transform: translateY(0); }
+        .hero-video-overlay { background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)); }
+
+        /* ER Diagram Connections */
+        .connector-v { width: 2px; height: 40px; background: #16a34a; margin: 0 auto; position: relative; }
+        .connector-v::after { content: '▼'; position: absolute; bottom: -10px; left: -6px; color: #16a34a; font-size: 12px; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 scroll-smooth">
+
+    <nav class="fixed w-full z-50 glass border-b border-white/20">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl font-extrabold text-green-700 tracking-tighter">ECO<span class="text-slate-900">REPEL</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-bold text-slate-600">
+                <a href="#about" class="hover:text-green-600 transition">Overview</a>
+                <a href="#science" class="hover:text-green-600 transition">Science</a>
+                <a href="#procedure" class="hover:text-green-600 transition">Procedure</a>
+                <a href="#use-cases" class="hover:text-green-600 transition">Applications</a>
+                <a href="#videos" class="bg-green-600 text-white px-5 py-2 rounded-full hover:bg-green-700 transition">Watch Demo</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden bg-slate-900">
+        <img src="https://chatgpt.com/backend-api/estuary/content?id=file_00000000e01071faa1e8349443454c44&ts=491966&p=fs&cid=1&sig=95ae0a9eeff3ae5f866b61be73e0b83edf5d61367dfd867ded4d536429c9d467&v=0" class="absolute inset-0 w-full h-full object-cover opacity-60" alt="Neem Leaves Hero">
+        <div class="absolute inset-0 hero-video-overlay"></div>
+        <div class="relative z-10 text-center px-6" data-aos="zoom-out">
+            <h1 class="text-5xl md:text-8xl font-extrabold text-white leading-tight mb-6">Herbal Power.<br><span class="text-green-400 font-light italic">Mosquito Free.</span></h1>
+            <p class="text-xl text-slate-200 max-w-2xl mx-auto mb-10 leading-relaxed">Scientific chemical prototype developed at MIT Academy of Engineering[cite: 1, 2].</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#procedure" class="px-10 py-4 bg-green-600 text-white rounded-2xl font-bold text-lg hover:bg-green-700 transition transform hover:scale-105">View Procedure</a>
+                <a href="#science" class="px-10 py-4 bg-white/10 backdrop-blur-md text-white border border-white/20 rounded-2xl font-bold text-lg hover:bg-white/20 transition">Learn Science</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="science" class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="text-4xl font-extrabold text-slate-900 mb-4">The Science of Repulsion</h2>
+                <p class="text-slate-500 max-w-xl mx-auto">Hover to see how Azadirachta indica (Neem) creates a protective barrier.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="neem-card relative group cursor-pointer overflow-hidden rounded-[2rem] shadow-2xl h-[500px]" data-aos="fade-right">
+                    <img src="https://images.boldsky.com/img/2023/10/dengueneemleaves5-1696501301.jpg">
+                    <div class="absolute inset-0 bg-green-900/60 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center p-10 text-center">
+                        <div>
+                            <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 pulse-green">🦠</div>
+                            <h3 class="text-3xl font-bold text-white mb-4">Biological Defense</h3>
+                            <p class="text-green-100 leading-relaxed">Neem contains Azadirachtin which disrupts mosquito sensory receptors.</p>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-6 left-6 text-white group-hover:opacity-0 transition">
+                        <p class="text-sm font-bold uppercase tracking-widest bg-green-600 px-3 py-1 rounded-full mb-2 inline-block">Natural Asset</p>
+                        <h4 class="text-3xl font-bold">Pure Neem Leaves</h4>
+                    </div>
+                </div>
+                <div class="space-y-8" data-aos="fade-left">
+                    <div class="p-6 bg-slate-50 rounded-3xl border border-slate-100">
+                        <h4 class="text-xl font-bold text-slate-900 mb-2">Essential Components</h4>
+                        <ul class="text-slate-600 text-sm space-y-2">
+                            <li>• <b>Coconut Oil:</b> Carrier for slow-release[cite: 19].</li>
+                            <li>• <b>Methanol Crystals:</b> For chemical stability[cite: 17].</li>
+                            <li>• <b>Essential Oils:</b> Fragrance & enhancement[cite: 18].</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="procedure" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-extrabold text-center mb-16" data-aos="fade-up">Manufacturing Procedure</h2>
+            
+            <div class="max-w-md mx-auto mb-20">
+                <div class="bg-white p-6 rounded-2xl shadow-md border-2 border-green-500 text-center" data-aos="fade-up">
+                    <h5 class="font-bold text-green-700">Neem Extraction</h5>
+                    <p class="text-[10px] text-slate-400 font-bold uppercase">Step 01</p>
+                </div>
+                <div class="connector-v"></div>
+                <div class="bg-white p-6 rounded-2xl shadow-md border-2 border-green-500 text-center" data-aos="fade-up">
+                    <h5 class="font-bold text-green-700">Chemical Mixing</h5>
+                    <p class="text-[10px] text-slate-400 font-bold uppercase">Step 02</p>
+                </div>
+                <div class="connector-v"></div>
+                <div class="bg-white p-6 rounded-2xl shadow-md border-2 border-green-500 text-center" data-aos="fade-up">
+                    <h5 class="font-bold text-green-700">Filtration & Packaging</h5>
+                    <p class="text-[10px] text-slate-400 font-bold uppercase">Step 03</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white p-8 rounded-[2rem] shadow-xl" data-aos="fade-right">
+                    <h4 class="text-2xl font-extrabold text-green-700 mb-6 underline">The Process</h4>
+                    <ol class="space-y-4 text-slate-600 text-sm">
+                        <li class="flex gap-4"><b>1.</b> Prepare neem extract from fresh leaves[cite: 29].</li>
+                        <li class="flex gap-4"><b>2.</b> Mix methanol crystals with required oils[cite: 30].</li>
+                        <li class="flex gap-4"><b>3.</b> Blend neem extract into the oil-methanol solution[cite: 31].</li>
+                        <li class="flex gap-4"><b>4.</b> Stir properly for uniform composition[cite: 32].</li>
+                        <li class="flex gap-4"><b>5.</b> Filter to remove organic residues[cite: 33].</li>
+                        <li class="flex gap-4"><b>6.</b> Pack in 100ml specialized plastic bottles[cite: 34].</li>
+                    </ol>
+                </div>
+                <div class="grid grid-cols-1 gap-6" data-aos="fade-left">
+                    <div class="bg-green-700 p-8 rounded-[2rem] text-white">
+                        <h4 class="text-xl font-bold mb-4">Chemical Composition</h4>
+                        <table class="w-full text-left text-sm">
+                            <tr class="border-b border-green-600"><td class="py-2">Neem Extract</td><td class="py-2 text-right font-bold">40%</td></tr>
+                            <tr class="border-b border-green-600"><td class="py-2">Coconut Oil</td><td class="py-2 text-right font-bold">30%</td></tr>
+                            <tr class="border-b border-green-600"><td class="py-2">Methanol/Water</td><td class="py-2 text-right font-bold">20%</td></tr>
+                            <tr><td class="py-2">Essential Oils</td><td class="py-2 text-right font-bold">10%</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="use-cases" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-extrabold text-center mb-16" data-aos="fade-up">Where to Use Eco-Repel</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-slate-50 p-8 rounded-[2rem] text-center shadow-sm" data-aos="zoom-in">
+                    <div class="text-4xl mb-4">🏠</div>
+                    <h5 class="font-bold">Home</h5>
+                    <p class="text-xs text-slate-400 mt-2">Safe for halls [cite: 9]</p>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-[2rem] text-center shadow-sm" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-4xl mb-4">⛺</div>
+                    <h5 class="font-bold">Outdoor</h5>
+                    <p class="text-xs text-slate-400 mt-2">Gardens [cite: 9]</p>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-[2rem] text-center shadow-sm" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-4xl mb-4">🏫</div>
+                    <h5 class="font-bold">Schools</h5>
+                    <p class="text-xs text-slate-400 mt-2">Eco-friendly [cite: 62]</p>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-[2rem] text-center shadow-sm" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="text-4xl mb-4">🏥</div>
+                    <h5 class="font-bold">Hospitals</h5>
+                    <p class="text-xs text-slate-400 mt-2">Safety standard [cite: 12]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-20 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12 text-center md:text-left">
+            <div>
+                <span class="text-2xl font-extrabold text-green-700 tracking-tighter uppercase">EcoRepel</span>
+                <p class="text-slate-400 text-sm mt-4 leading-relaxed">Chemical Prototype Preparation of Mosquito Liquid[cite: 4].</p>
+            </div>
+            <div>
+                <h6 class="font-extrabold text-slate-900 mb-4 uppercase">The Team [cite: 5]</h6>
+                <ul class="text-slate-500 text-sm space-y-2 font-semibold">
+                    <li>Omkar Awad</li>
+                    <li>Piyush Awari</li>
+                    <li>Jay Galande</li>
+                </ul>
+            </div>
+            <div>
+                <h6 class="font-extrabold text-slate-900 mb-4 uppercase tracking-widest">Institution [cite: 1, 2]</h6>
+                <p class="text-slate-400 text-xs">MIT Academy of Engineering<br>Autonomous Institute<br>Pune, Maharashtra</p>
+            </div>
+        </div>
+        <div class="text-center mt-20 pt-8 border-t border-slate-50 text-[10px] text-slate-300 uppercase tracking-widest font-bold italic">
+            © 2026 Eco-Repel Prototype Innovation
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1200, once: true });</script>
+</body>
+</html>
